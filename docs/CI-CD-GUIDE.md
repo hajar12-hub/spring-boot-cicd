@@ -695,13 +695,3 @@ probes:
 
 ---
 
-## Next Steps
-
-1. Verify `ghcr.io/hajar12-hub/spring-boot-cicd` is configured in `Jenkinsfile` and `helm/spring-boot-cicd/values.yaml`
-2. Create Jenkins credential `ghcr-credentials` (username `hajar12-hub`, PAT with `write:packages`)
-3. Stand up Jenkins + SonarQube locally: `docker compose up -d` (see root `docker-compose.yml` and README)
-4. Create GitHub repo, push code, and configure Jenkins webhook
-5. Run `./scripts/setup-ghcr-secret.sh` on your Kubernetes cluster before the first deploy
-6. Run the Jenkins pipeline on a feature branch (CI only), then merge to `main` for full deploy
-
-For questions about a specific stage, open the corresponding file in this repo — each artifact maps 1:1 to a pipeline stage.
