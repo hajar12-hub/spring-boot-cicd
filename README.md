@@ -1,6 +1,6 @@
 # Spring Boot CI/CD Showcase
 
-Production-style end-to-end CI/CD pipeline for a Spring Boot REST API — built to demonstrate DevOps skills for portfolio and interview discussions.
+Production-style end-to-end CI/CD pipeline for a Spring Boot REST API.
 
 ## Architecture
 
